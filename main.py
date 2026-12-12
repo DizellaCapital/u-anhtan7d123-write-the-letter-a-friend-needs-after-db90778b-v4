@@ -5,6 +5,8 @@ its own line so it reads as a letter, and one concrete tomorrow step
 (the kitchen table) turns encouragement into a shared next step,
 keeping the home motif of the cracked mug and the spare key.
 693 characters, inside the 1-700 gate; output is byte-deterministic.
+Finisher pass: entry text verified byte-exact against the approved
+v4 letter (sha256 3b953207...223a7) before packaging; unchanged.
 """
 
 import os
